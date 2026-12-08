@@ -1,0 +1,460 @@
+{
+  "$schema": "../../schemas/dataset.schema.json",
+  "schemaVersion": 1,
+  "meta": {
+    "languageId": "urdu",
+    "kind": "fixture",
+    "title": "Urdu development fixture (not a real dataset)",
+    "variant": "Standard Urdu",
+    "script": {
+      "code": "Arab",
+      "name": "Perso-Arabic (Nastaliq)"
+    },
+    "direction": "rtl",
+    "version": "0.0.1",
+    "publishedAt": null,
+    "lastUpdated": "2026-12-05",
+    "targetEntryCount": 2000,
+    "corpus": {
+      "name": "None (development fixture)",
+      "type": "none",
+      "description": "These words were chosen by hand to exercise the interface. Their order is illustrative and is NOT a frequency ranking.",
+      "url": null
+    },
+    "methodology": {
+      "ranking": "Illustrative order chosen by hand. Not derived from any corpus.",
+      "tokenization": "Not applicable (no corpus).",
+      "lemmatization": "Not applicable (no corpus). Verbs are listed in their dictionary form."
+    },
+    "translationSources": [
+      "Written by the Sikho project for interface testing. Not reviewed by a native speaker."
+    ],
+    "romanizationSystem": {
+      "name": "Simplified ALA-LC",
+      "description": "Long vowels carry a macron (ā, ī, ū) and ṉ marks a nasal vowel."
+    },
+    "pronunciationGuide": "Pronunciations are rough English respellings. Capital letters are not used for stress. Letters in parentheses, like (n), mean the vowel before is nasal: let air flow through your nose.",
+    "license": {
+      "id": "CC0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Development fixture written by the Sikho project. No attribution required."
+    },
+    "sources": [
+      {
+        "id": "sikho-fixture",
+        "title": "Sikho development fixture (hand-written, unreviewed)",
+        "url": null,
+        "license": "CC0-1.0",
+        "attribution": null,
+        "usedFor": [
+          "translation",
+          "romanization",
+          "pronunciation",
+          "examples"
+        ]
+      }
+    ],
+    "validation": {
+      "status": "draft",
+      "reviewers": [],
+      "notes": "Development fixture. Not reviewed. Not a frequency list. Must never be published."
+    }
+  },
+  "entries": [
+    {
+      "id": "urd-fx-001",
+      "rank": 1,
+      "native": "ہے",
+      "romanization": "hai",
+      "pronunciation": "heh",
+      "translation": "is",
+      "alternativeTranslations": [],
+      "partOfSpeech": "auxiliary",
+      "lemma": "ہونا",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-002",
+      "rank": 2,
+      "native": "اور",
+      "romanization": "aur",
+      "pronunciation": "or",
+      "translation": "and",
+      "alternativeTranslations": [],
+      "partOfSpeech": "conjunction",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-003",
+      "rank": 3,
+      "native": "میں",
+      "romanization": "mẽ",
+      "pronunciation": "meh(n)",
+      "translation": "in",
+      "alternativeTranslations": [
+        "inside"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": "Spelled the same as میں (may(n)), I. Context tells them apart.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-004",
+      "rank": 4,
+      "native": "نہیں",
+      "romanization": "nahīṉ",
+      "pronunciation": "nuh-hee(n)",
+      "translation": "no",
+      "alternativeTranslations": [
+        "not"
+      ],
+      "partOfSpeech": "particle",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-005",
+      "rank": 5,
+      "native": "کیا",
+      "romanization": "kyā",
+      "pronunciation": "kyaa",
+      "translation": "what",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "At the start of a sentence it turns it into a yes-or-no question.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-006",
+      "rank": 6,
+      "native": "آپ",
+      "romanization": "āp",
+      "pronunciation": "aap",
+      "translation": "you (polite)",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "The respectful 'you'.",
+      "register": "polite",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-007",
+      "rank": 7,
+      "native": "میں",
+      "romanization": "maiṉ",
+      "pronunciation": "may(n)",
+      "translation": "I",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "Spelled the same as میں (meh(n)), in.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-008",
+      "rank": 8,
+      "native": "ہم",
+      "romanization": "ham",
+      "pronunciation": "hum",
+      "translation": "we",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-009",
+      "rank": 9,
+      "native": "شکریہ",
+      "romanization": "shukriya",
+      "pronunciation": "shook-ree-yaa",
+      "translation": "thank you",
+      "alternativeTranslations": [
+        "thanks"
+      ],
+      "partOfSpeech": "interjection",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-010",
+      "rank": 10,
+      "native": "پانی",
+      "romanization": "pānī",
+      "pronunciation": "paa-nee",
+      "translation": "water",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-011",
+      "rank": 11,
+      "native": "گھر",
+      "romanization": "ghar",
+      "pronunciation": "ghur",
+      "translation": "home",
+      "alternativeTranslations": [
+        "house"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-012",
+      "rank": 12,
+      "native": "دوست",
+      "romanization": "dost",
+      "pronunciation": "dohst",
+      "translation": "friend",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-013",
+      "rank": 13,
+      "native": "اچھا",
+      "romanization": "acchā",
+      "pronunciation": "uch-chaa",
+      "translation": "good",
+      "alternativeTranslations": [
+        "okay"
+      ],
+      "partOfSpeech": "adjective",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-014",
+      "rank": 14,
+      "native": "بہت",
+      "romanization": "bahut",
+      "pronunciation": "buh-hoot",
+      "translation": "very",
+      "alternativeTranslations": [
+        "a lot"
+      ],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-015",
+      "rank": 15,
+      "native": "کہاں",
+      "romanization": "kahāṉ",
+      "pronunciation": "kuh-haa(n)",
+      "translation": "where",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-016",
+      "rank": 16,
+      "native": "کب",
+      "romanization": "kab",
+      "pronunciation": "kub",
+      "translation": "when",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-017",
+      "rank": 17,
+      "native": "کیوں",
+      "romanization": "kyūṉ",
+      "pronunciation": "kyoo(n)",
+      "translation": "why",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-018",
+      "rank": 18,
+      "native": "دن",
+      "romanization": "din",
+      "pronunciation": "din",
+      "translation": "day",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-019",
+      "rank": 19,
+      "native": "رات",
+      "romanization": "rāt",
+      "pronunciation": "raat",
+      "translation": "night",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "urd-fx-020",
+      "rank": 20,
+      "native": "السلام علیکم",
+      "romanization": "assalāmu ʿalaikum",
+      "pronunciation": "uh-suh-laa-moo uh-lay-kum",
+      "translation": "hello",
+      "alternativeTranslations": [
+        "peace be upon you"
+      ],
+      "partOfSpeech": "phrase",
+      "lemma": null,
+      "usageNotes": "A common greeting. The usual reply is وعلیکم السلام (wuh-uh-lay-kum us-suh-laam).",
+      "register": "polite",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    }
+  ]
+}

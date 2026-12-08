@@ -1,0 +1,552 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "languageId": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "production",
+            "fixture"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "script": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "pattern": "^[A-Z][a-z]{3}$"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "code",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "publishedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+        },
+        "targetEntryCount": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "corpus": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "subtitles",
+                "web",
+                "news",
+                "books",
+                "spoken",
+                "social",
+                "mixed",
+                "none"
+              ]
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "type",
+            "description",
+            "url"
+          ],
+          "additionalProperties": false
+        },
+        "methodology": {
+          "type": "object",
+          "properties": {
+            "ranking": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tokenization": {
+              "type": "string",
+              "minLength": 1
+            },
+            "lemmatization": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "ranking",
+            "tokenization",
+            "lemmatization"
+          ],
+          "additionalProperties": false
+        },
+        "translationSources": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "romanizationSystem": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "description"
+          ],
+          "additionalProperties": false
+        },
+        "pronunciationGuide": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uri"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "attribution": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "url",
+            "attribution"
+          ],
+          "additionalProperties": false
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "usedFor": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "frequency",
+                    "translation",
+                    "romanization",
+                    "pronunciation",
+                    "examples",
+                    "review"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "url",
+              "license",
+              "attribution",
+              "usedFor"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "validation": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "draft",
+                "in-review",
+                "validated"
+              ]
+            },
+            "reviewers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "reviewers",
+            "notes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "languageId",
+        "kind",
+        "title",
+        "variant",
+        "script",
+        "direction",
+        "version",
+        "publishedAt",
+        "lastUpdated",
+        "targetEntryCount",
+        "corpus",
+        "methodology",
+        "translationSources",
+        "romanizationSystem",
+        "pronunciationGuide",
+        "license",
+        "sources",
+        "validation"
+      ],
+      "additionalProperties": false
+    },
+    "entries": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "rank": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "native": {
+            "type": "string",
+            "minLength": 1
+          },
+          "romanization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pronunciation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternativeTranslations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "partOfSpeech": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "noun",
+                  "pronoun",
+                  "verb",
+                  "adjective",
+                  "adverb",
+                  "postposition",
+                  "preposition",
+                  "conjunction",
+                  "particle",
+                  "interjection",
+                  "determiner",
+                  "numeral",
+                  "auxiliary",
+                  "phrase",
+                  "other"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lemma": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "usageNotes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "register": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "formal",
+                  "neutral",
+                  "informal",
+                  "polite",
+                  "colloquial",
+                  "literary"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "dialect": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "example": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "native": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "romanization": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "translation": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "validated": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "native",
+                  "romanization",
+                  "translation",
+                  "validated"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "validation": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "machine-checked",
+              "reviewed",
+              "native-speaker-verified"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "rank",
+          "native",
+          "romanization",
+          "pronunciation",
+          "translation",
+          "alternativeTranslations",
+          "partOfSpeech",
+          "lemma",
+          "usageNotes",
+          "register",
+          "dialect",
+          "example",
+          "sources",
+          "validation"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "meta",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "title": "Sikho vocabulary dataset"
+}

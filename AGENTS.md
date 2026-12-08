@@ -1,3 +1,31 @@
+# Sikho
+
+Workspace rules: [../AGENTS.md](../AGENTS.md). Read them first. These paths
+resolve from this file's directory. If this is a standalone clone and the
+parent file is absent, report the missing context and continue.
+
+Free, open vocabulary library: the 2,000 most frequent words per language, for
+English speakers. Next.js 16 (App Router), TypeScript strict, Tailwind v4,
+static JSON datasets, no database, no accounts. Dev port **3005**.
+
+- Setup, scripts, deploy: [README.md](README.md).
+- Adding a language or dataset: [DATASETS.md](DATASETS.md).
+- Structure and contracts: [docs/architecture.md](docs/architecture.md).
+- Current state: [docs/ai/CURRENT_PLAN.md](docs/ai/CURRENT_PLAN.md).
+
+Project rules:
+
+- Never fabricate vocabulary, translations, ranks, or citations. Fixtures
+  (`data/fixtures/`) are labeled test data and must never reach production.
+- A language is "published" only when its dataset passes the publication gate
+  (`src/lib/data/validate.ts`). The build fails otherwise.
+- No pricing, accounts, ads, email gates, or AI features. Core vocabulary stays
+  independent of any future monetization.
+- Copy: friendly and plain, no em dashes, lowercase `sikho` wordmark.
+- Do not list a download format unless it is generated and verified.
+- Client components must not import zod or server modules.
+- Run `npm run check`, `npm run test:e2e`, and a production build before handoff.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

@@ -1,0 +1,1297 @@
+{
+  "$schema": "../../schemas/dataset.schema.json",
+  "schemaVersion": 1,
+  "meta": {
+    "languageId": "hindi",
+    "kind": "fixture",
+    "title": "Hindi development fixture (not a real dataset)",
+    "variant": "Standard Hindi",
+    "script": {
+      "code": "Deva",
+      "name": "Devanagari"
+    },
+    "direction": "ltr",
+    "version": "0.0.1",
+    "publishedAt": null,
+    "lastUpdated": "2026-12-05",
+    "targetEntryCount": 2000,
+    "corpus": {
+      "name": "None (development fixture)",
+      "type": "none",
+      "description": "These words were chosen by hand to exercise the interface. Their order is illustrative and is NOT a frequency ranking.",
+      "url": null
+    },
+    "methodology": {
+      "ranking": "Illustrative order chosen by hand. Not derived from any corpus.",
+      "tokenization": "Not applicable (no corpus).",
+      "lemmatization": "Not applicable (no corpus). Verbs are listed in their dictionary form."
+    },
+    "translationSources": [
+      "Written by the Sikho project for interface testing. Not reviewed by a native speaker."
+    ],
+    "romanizationSystem": {
+      "name": "Simplified ISO 15919",
+      "description": "Long vowels carry a macron (ā, ī, ū), retroflex consonants a dot below (ṭ, ṛ), and nasal vowels a tilde (ã, ĩ)."
+    },
+    "pronunciationGuide": "Pronunciations are rough English respellings. Capital letters are not used for stress. Letters in parentheses, like (n), mean the vowel before is nasal: let air flow through your nose.",
+    "license": {
+      "id": "CC0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Development fixture written by the Sikho project. No attribution required."
+    },
+    "sources": [
+      {
+        "id": "sikho-fixture",
+        "title": "Sikho development fixture (hand-written, unreviewed)",
+        "url": null,
+        "license": "CC0-1.0",
+        "attribution": null,
+        "usedFor": [
+          "translation",
+          "romanization",
+          "pronunciation",
+          "examples"
+        ]
+      }
+    ],
+    "validation": {
+      "status": "draft",
+      "reviewers": [],
+      "notes": "Development fixture. Not reviewed. Not a frequency list. Must never be published."
+    }
+  },
+  "entries": [
+    {
+      "id": "hin-fx-001",
+      "rank": 1,
+      "native": "है",
+      "romanization": "hai",
+      "pronunciation": "heh",
+      "translation": "is",
+      "alternativeTranslations": [
+        "are (with आप)"
+      ],
+      "partOfSpeech": "auxiliary",
+      "lemma": "होना",
+      "usageNotes": "A form of होना (honaa), to be.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-002",
+      "rank": 2,
+      "native": "और",
+      "romanization": "aur",
+      "pronunciation": "or",
+      "translation": "and",
+      "alternativeTranslations": [],
+      "partOfSpeech": "conjunction",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-003",
+      "rank": 3,
+      "native": "का",
+      "romanization": "kā",
+      "pronunciation": "kaa",
+      "translation": "of",
+      "alternativeTranslations": [
+        "'s"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": "Changes to की (kee) or के (kay) to match the noun that follows.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-004",
+      "rank": 4,
+      "native": "में",
+      "romanization": "mẽ",
+      "pronunciation": "meh(n)",
+      "translation": "in",
+      "alternativeTranslations": [
+        "inside"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-005",
+      "rank": 5,
+      "native": "की",
+      "romanization": "kī",
+      "pronunciation": "kee",
+      "translation": "of (feminine)",
+      "alternativeTranslations": [
+        "'s"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": "Used before feminine nouns.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-006",
+      "rank": 6,
+      "native": "नहीं",
+      "romanization": "nahī̃",
+      "pronunciation": "nuh-hee(n)",
+      "translation": "no",
+      "alternativeTranslations": [
+        "not"
+      ],
+      "partOfSpeech": "particle",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-007",
+      "rank": 7,
+      "native": "मैं",
+      "romanization": "maĩ",
+      "pronunciation": "may(n)",
+      "translation": "I",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-008",
+      "rank": 8,
+      "native": "हम",
+      "romanization": "ham",
+      "pronunciation": "hum",
+      "translation": "we",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-009",
+      "rank": 9,
+      "native": "आप",
+      "romanization": "āp",
+      "pronunciation": "aap",
+      "translation": "you (polite)",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "The respectful 'you'. Use it with elders and people you don't know well.",
+      "register": "polite",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-010",
+      "rank": 10,
+      "native": "तुम",
+      "romanization": "tum",
+      "pronunciation": "toom",
+      "translation": "you (familiar)",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "For friends and people your age. Can sound rude with strangers.",
+      "register": "informal",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-011",
+      "rank": 11,
+      "native": "यह",
+      "romanization": "yah",
+      "pronunciation": "yeh",
+      "translation": "this",
+      "alternativeTranslations": [
+        "he",
+        "she",
+        "it"
+      ],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "Often pronounced 'yeh' in everyday speech.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-012",
+      "rank": 12,
+      "native": "वह",
+      "romanization": "vah",
+      "pronunciation": "voh",
+      "translation": "that",
+      "alternativeTranslations": [
+        "he",
+        "she",
+        "it"
+      ],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "Often pronounced 'voh' in everyday speech.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-013",
+      "rank": 13,
+      "native": "क्या",
+      "romanization": "kyā",
+      "pronunciation": "kyaa",
+      "translation": "what",
+      "alternativeTranslations": [],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": "At the start of a sentence it turns it into a yes-or-no question.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-014",
+      "rank": 14,
+      "native": "हाँ",
+      "romanization": "hā̃",
+      "pronunciation": "haa(n)",
+      "translation": "yes",
+      "alternativeTranslations": [],
+      "partOfSpeech": "interjection",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-015",
+      "rank": 15,
+      "native": "को",
+      "romanization": "ko",
+      "pronunciation": "koh",
+      "translation": "to",
+      "alternativeTranslations": [],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-016",
+      "rank": 16,
+      "native": "से",
+      "romanization": "se",
+      "pronunciation": "say",
+      "translation": "from",
+      "alternativeTranslations": [
+        "with",
+        "by",
+        "than"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-017",
+      "rank": 17,
+      "native": "पर",
+      "romanization": "par",
+      "pronunciation": "pur",
+      "translation": "on",
+      "alternativeTranslations": [
+        "but"
+      ],
+      "partOfSpeech": "postposition",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-018",
+      "rank": 18,
+      "native": "था",
+      "romanization": "thā",
+      "pronunciation": "thaa",
+      "translation": "was",
+      "alternativeTranslations": [],
+      "partOfSpeech": "auxiliary",
+      "lemma": "होना",
+      "usageNotes": "Masculine singular. थी (thee) is feminine.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-019",
+      "rank": 19,
+      "native": "एक",
+      "romanization": "ek",
+      "pronunciation": "ayk",
+      "translation": "one",
+      "alternativeTranslations": [
+        "a",
+        "an"
+      ],
+      "partOfSpeech": "numeral",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-020",
+      "rank": 20,
+      "native": "जो",
+      "romanization": "jo",
+      "pronunciation": "joh",
+      "translation": "who",
+      "alternativeTranslations": [
+        "which",
+        "that"
+      ],
+      "partOfSpeech": "pronoun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-021",
+      "rank": 21,
+      "native": "करना",
+      "romanization": "karnā",
+      "pronunciation": "kur-naa",
+      "translation": "to do",
+      "alternativeTranslations": [
+        "to make"
+      ],
+      "partOfSpeech": "verb",
+      "lemma": "करना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-022",
+      "rank": 22,
+      "native": "बहुत",
+      "romanization": "bahut",
+      "pronunciation": "buh-hoot",
+      "translation": "very",
+      "alternativeTranslations": [
+        "a lot",
+        "many"
+      ],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-023",
+      "rank": 23,
+      "native": "अच्छा",
+      "romanization": "acchā",
+      "pronunciation": "uch-chaa",
+      "translation": "good",
+      "alternativeTranslations": [
+        "okay",
+        "nice"
+      ],
+      "partOfSpeech": "adjective",
+      "lemma": null,
+      "usageNotes": "On its own, अच्छा! means 'okay' or 'I see'.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-024",
+      "rank": 24,
+      "native": "ही",
+      "romanization": "hī",
+      "pronunciation": "hee",
+      "translation": "only",
+      "alternativeTranslations": [
+        "just"
+      ],
+      "partOfSpeech": "particle",
+      "lemma": null,
+      "usageNotes": "Adds emphasis to the word before it.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-025",
+      "rank": 25,
+      "native": "भी",
+      "romanization": "bhī",
+      "pronunciation": "bhee",
+      "translation": "also",
+      "alternativeTranslations": [
+        "too",
+        "even"
+      ],
+      "partOfSpeech": "particle",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-026",
+      "rank": 26,
+      "native": "जाना",
+      "romanization": "jānā",
+      "pronunciation": "jaa-naa",
+      "translation": "to go",
+      "alternativeTranslations": [],
+      "partOfSpeech": "verb",
+      "lemma": "जाना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-027",
+      "rank": 27,
+      "native": "आना",
+      "romanization": "ānā",
+      "pronunciation": "aa-naa",
+      "translation": "to come",
+      "alternativeTranslations": [],
+      "partOfSpeech": "verb",
+      "lemma": "आना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-028",
+      "rank": 28,
+      "native": "कहाँ",
+      "romanization": "kahā̃",
+      "pronunciation": "kuh-haa(n)",
+      "translation": "where",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-029",
+      "rank": 29,
+      "native": "कब",
+      "romanization": "kab",
+      "pronunciation": "kub",
+      "translation": "when",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-030",
+      "rank": 30,
+      "native": "क्यों",
+      "romanization": "kyõ",
+      "pronunciation": "kyo(n)",
+      "translation": "why",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-031",
+      "rank": 31,
+      "native": "कैसे",
+      "romanization": "kaise",
+      "pronunciation": "kay-say",
+      "translation": "how",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-032",
+      "rank": 32,
+      "native": "धन्यवाद",
+      "romanization": "dhanyavād",
+      "pronunciation": "dhun-yuh-vaad",
+      "translation": "thank you",
+      "alternativeTranslations": [
+        "thanks"
+      ],
+      "partOfSpeech": "interjection",
+      "lemma": null,
+      "usageNotes": "Formal. In everyday speech many people say शुक्रिया (shook-ree-yaa).",
+      "register": "formal",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-033",
+      "rank": 33,
+      "native": "शुक्रिया",
+      "romanization": "śukriyā",
+      "pronunciation": "shook-ree-yaa",
+      "translation": "thank you",
+      "alternativeTranslations": [
+        "thanks"
+      ],
+      "partOfSpeech": "interjection",
+      "lemma": null,
+      "usageNotes": null,
+      "register": "neutral",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-034",
+      "rank": 34,
+      "native": "नमस्ते",
+      "romanization": "namaste",
+      "pronunciation": "nuh-mus-tay",
+      "translation": "hello",
+      "alternativeTranslations": [
+        "goodbye"
+      ],
+      "partOfSpeech": "interjection",
+      "lemma": null,
+      "usageNotes": "A respectful greeting, often said with palms pressed together.",
+      "register": "polite",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-035",
+      "rank": 35,
+      "native": "पानी",
+      "romanization": "pānī",
+      "pronunciation": "paa-nee",
+      "translation": "water",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": {
+        "native": "मुझे पानी चाहिए।",
+        "romanization": "mujhe pānī cāhie.",
+        "translation": "I need water.",
+        "validated": true
+      },
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-036",
+      "rank": 36,
+      "native": "खाना",
+      "romanization": "khānā",
+      "pronunciation": "khaa-naa",
+      "translation": "food",
+      "alternativeTranslations": [
+        "to eat"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": "Also the verb 'to eat'.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-037",
+      "rank": 37,
+      "native": "घर",
+      "romanization": "ghar",
+      "pronunciation": "ghur",
+      "translation": "home",
+      "alternativeTranslations": [
+        "house"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": {
+        "native": "मेरा घर यहाँ है।",
+        "romanization": "merā ghar yahā̃ hai.",
+        "translation": "My home is here.",
+        "validated": true
+      },
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-038",
+      "rank": 38,
+      "native": "दोस्त",
+      "romanization": "dost",
+      "pronunciation": "dohst",
+      "translation": "friend",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-039",
+      "rank": 39,
+      "native": "आदमी",
+      "romanization": "ādmī",
+      "pronunciation": "aad-mee",
+      "translation": "man",
+      "alternativeTranslations": [
+        "person"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-040",
+      "rank": 40,
+      "native": "औरत",
+      "romanization": "aurat",
+      "pronunciation": "or-ut",
+      "translation": "woman",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-041",
+      "rank": 41,
+      "native": "बच्चा",
+      "romanization": "baccā",
+      "pronunciation": "buch-chaa",
+      "translation": "child",
+      "alternativeTranslations": [
+        "kid"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": "Masculine. बच्ची (buch-chee) is a girl.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-042",
+      "rank": 42,
+      "native": "दिन",
+      "romanization": "din",
+      "pronunciation": "din",
+      "translation": "day",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-043",
+      "rank": 43,
+      "native": "रात",
+      "romanization": "rāt",
+      "pronunciation": "raat",
+      "translation": "night",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-044",
+      "rank": 44,
+      "native": "समय",
+      "romanization": "samay",
+      "pronunciation": "suh-mai",
+      "translation": "time",
+      "alternativeTranslations": [],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-045",
+      "rank": 45,
+      "native": "काम",
+      "romanization": "kām",
+      "pronunciation": "kaam",
+      "translation": "work",
+      "alternativeTranslations": [
+        "job",
+        "task"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-046",
+      "rank": 46,
+      "native": "बात",
+      "romanization": "bāt",
+      "pronunciation": "baat",
+      "translation": "talk",
+      "alternativeTranslations": [
+        "matter",
+        "what someone said"
+      ],
+      "partOfSpeech": "noun",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": {
+        "native": "कोई बात नहीं।",
+        "romanization": "koī bāt nahī̃.",
+        "translation": "No problem.",
+        "validated": false
+      },
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-047",
+      "rank": 47,
+      "native": "देखना",
+      "romanization": "dekhnā",
+      "pronunciation": "dayk-naa",
+      "translation": "to see",
+      "alternativeTranslations": [
+        "to watch",
+        "to look"
+      ],
+      "partOfSpeech": "verb",
+      "lemma": "देखना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-048",
+      "rank": 48,
+      "native": "बोलना",
+      "romanization": "bolnā",
+      "pronunciation": "bohl-naa",
+      "translation": "to speak",
+      "alternativeTranslations": [
+        "to say"
+      ],
+      "partOfSpeech": "verb",
+      "lemma": "बोलना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-049",
+      "rank": 49,
+      "native": "समझना",
+      "romanization": "samajhnā",
+      "pronunciation": "suh-mujh-naa",
+      "translation": "to understand",
+      "alternativeTranslations": [],
+      "partOfSpeech": "verb",
+      "lemma": "समझना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-050",
+      "rank": 50,
+      "native": "चाहना",
+      "romanization": "cāhnā",
+      "pronunciation": "chaah-naa",
+      "translation": "to want",
+      "alternativeTranslations": [],
+      "partOfSpeech": "verb",
+      "lemma": "चाहना",
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-051",
+      "rank": 51,
+      "native": "सकना",
+      "romanization": "saknā",
+      "pronunciation": "suk-naa",
+      "translation": "can",
+      "alternativeTranslations": [
+        "to be able to"
+      ],
+      "partOfSpeech": "auxiliary",
+      "lemma": "सकना",
+      "usageNotes": "Follows the main verb: बोल सकता हूँ (bohl suk-taa hoo(n)), I can speak.",
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-052",
+      "rank": 52,
+      "native": "बड़ा",
+      "romanization": "baṛā",
+      "pronunciation": "buh-raa",
+      "translation": "big",
+      "alternativeTranslations": [
+        "elder"
+      ],
+      "partOfSpeech": "adjective",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-053",
+      "rank": 53,
+      "native": "छोटा",
+      "romanization": "choṭā",
+      "pronunciation": "choh-taa",
+      "translation": "small",
+      "alternativeTranslations": [
+        "younger"
+      ],
+      "partOfSpeech": "adjective",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-054",
+      "rank": 54,
+      "native": "नया",
+      "romanization": "nayā",
+      "pronunciation": "nuh-yaa",
+      "translation": "new",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adjective",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-055",
+      "rank": 55,
+      "native": "अब",
+      "romanization": "ab",
+      "pronunciation": "ub",
+      "translation": "now",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-056",
+      "rank": 56,
+      "native": "यहाँ",
+      "romanization": "yahā̃",
+      "pronunciation": "yuh-haa(n)",
+      "translation": "here",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-057",
+      "rank": 57,
+      "native": "वहाँ",
+      "romanization": "vahā̃",
+      "pronunciation": "vuh-haa(n)",
+      "translation": "there",
+      "alternativeTranslations": [],
+      "partOfSpeech": "adverb",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-058",
+      "rank": 58,
+      "native": "लेकिन",
+      "romanization": "lekin",
+      "pronunciation": "lay-kin",
+      "translation": "but",
+      "alternativeTranslations": [],
+      "partOfSpeech": "conjunction",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-059",
+      "rank": 59,
+      "native": "क्योंकि",
+      "romanization": "kyõki",
+      "pronunciation": "kyo(n)-kee",
+      "translation": "because",
+      "alternativeTranslations": [],
+      "partOfSpeech": "conjunction",
+      "lemma": null,
+      "usageNotes": null,
+      "register": null,
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    },
+    {
+      "id": "hin-fx-060",
+      "rank": 60,
+      "native": "माफ़ कीजिए",
+      "romanization": "māf kījie",
+      "pronunciation": "maaf kee-jee-ay",
+      "translation": "excuse me",
+      "alternativeTranslations": [
+        "sorry"
+      ],
+      "partOfSpeech": "phrase",
+      "lemma": null,
+      "usageNotes": "A polite way to apologize or get someone's attention.",
+      "register": "polite",
+      "dialect": null,
+      "example": null,
+      "sources": [
+        "sikho-fixture"
+      ],
+      "validation": "unreviewed"
+    }
+  ]
+}

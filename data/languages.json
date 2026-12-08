@@ -1,0 +1,1768 @@
+{
+  "$comment": "Language registry. Edit by hand; validated by `npm run data:validate`. See DATASETS.md.",
+  "schemaVersion": 1,
+  "languages": [
+    {
+      "id": "hindi",
+      "slug": "hindi",
+      "englishName": "Hindi",
+      "nativeName": "हिन्दी",
+      "bcp47": "hi",
+      "iso639_1": "hi",
+      "iso639_3": "hin",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Standard Hindi",
+      "dialectNotes": "Everyday Hindi overlaps heavily with Urdu in speech. Regional varieties differ in vocabulary and pronunciation.",
+      "direction": "ltr",
+      "status": "in-curation",
+      "curationPriority": 1,
+      "description": "Spoken across northern and central India and understood far beyond it, from film and music to family conversations abroad."
+    },
+    {
+      "id": "nepali",
+      "slug": "nepali",
+      "englishName": "Nepali",
+      "nativeName": "नेपाली",
+      "bcp47": "ne",
+      "iso639_1": "ne",
+      "iso639_3": "npi",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Standard Nepali",
+      "dialectNotes": "Spoken as a first or shared language across Nepal and parts of India and Bhutan.",
+      "direction": "ltr",
+      "status": "in-curation",
+      "curationPriority": 2,
+      "description": "The shared language of Nepal, also spoken in Darjeeling, Sikkim, Bhutan, and Nepali communities worldwide."
+    },
+    {
+      "id": "punjabi",
+      "slug": "punjabi",
+      "englishName": "Punjabi",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "bcp47": "pa",
+      "iso639_1": "pa",
+      "iso639_3": "pan",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Guru",
+          "name": "Gurmukhi",
+          "direction": "ltr"
+        },
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Eastern Punjabi (Gurmukhi script)",
+      "dialectNotes": "Western Punjabi in Pakistan is usually written in the Shahmukhi (Perso-Arabic) script and has its own ISO code (pnb).",
+      "direction": "ltr",
+      "status": "in-curation",
+      "curationPriority": 3,
+      "description": "Spoken across Punjab on both sides of the border and by large diaspora communities in the UK, Canada, and beyond."
+    },
+    {
+      "id": "bangla",
+      "slug": "bangla",
+      "englishName": "Bangla",
+      "nativeName": "বাংলা",
+      "bcp47": "bn",
+      "iso639_1": "bn",
+      "iso639_3": "ben",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Beng",
+          "name": "Bengali-Assamese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Standard Bangla",
+      "dialectNotes": "Spoken Bangla varies between Bangladesh and West Bengal, and regional varieties such as Sylheti and Chittagonian differ considerably.",
+      "direction": "ltr",
+      "status": "in-curation",
+      "curationPriority": 4,
+      "description": "Spoken in Bangladesh and the Indian state of West Bengal, with a rich literary tradition and a large global diaspora."
+    },
+    {
+      "id": "urdu",
+      "slug": "urdu",
+      "englishName": "Urdu",
+      "nativeName": "اردو",
+      "bcp47": "ur",
+      "iso639_1": "ur",
+      "iso639_3": "urd",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Standard Urdu (Nastaliq style)",
+      "dialectNotes": "Everyday Urdu overlaps heavily with Hindi in speech.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The national language of Pakistan and widely spoken in India, written right to left in the flowing Nastaliq style."
+    },
+    {
+      "id": "tamil",
+      "slug": "tamil",
+      "englishName": "Tamil",
+      "nativeName": "தமிழ்",
+      "bcp47": "ta",
+      "iso639_1": "ta",
+      "iso639_3": "tam",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Taml",
+          "name": "Tamil",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Spoken Tamil differs noticeably from the formal written standard. Sri Lankan Tamil has its own features.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "One of the world's oldest living literary languages, spoken in Tamil Nadu, Sri Lanka, Singapore, and a worldwide diaspora."
+    },
+    {
+      "id": "telugu",
+      "slug": "telugu",
+      "englishName": "Telugu",
+      "nativeName": "తెలుగు",
+      "bcp47": "te",
+      "iso639_1": "te",
+      "iso639_3": "tel",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Telu",
+          "name": "Telugu",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken mainly in Andhra Pradesh and Telangana, with a large community abroad."
+    },
+    {
+      "id": "gujarati",
+      "slug": "gujarati",
+      "englishName": "Gujarati",
+      "nativeName": "ગુજરાતી",
+      "bcp47": "gu",
+      "iso639_1": "gu",
+      "iso639_3": "guj",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Gujr",
+          "name": "Gujarati",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Gujarat and by Gujarati communities across East Africa, the UK, and North America."
+    },
+    {
+      "id": "marathi",
+      "slug": "marathi",
+      "englishName": "Marathi",
+      "nativeName": "मराठी",
+      "bcp47": "mr",
+      "iso639_1": "mr",
+      "iso639_3": "mar",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Maharashtra, including Mumbai and Pune."
+    },
+    {
+      "id": "malayalam",
+      "slug": "malayalam",
+      "englishName": "Malayalam",
+      "nativeName": "മലയാളം",
+      "bcp47": "ml",
+      "iso639_1": "ml",
+      "iso639_3": "mal",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Mlym",
+          "name": "Malayalam",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Kerala and Lakshadweep and by Malayali communities in the Gulf and beyond."
+    },
+    {
+      "id": "kannada",
+      "slug": "kannada",
+      "englishName": "Kannada",
+      "nativeName": "ಕನ್ನಡ",
+      "bcp47": "kn",
+      "iso639_1": "kn",
+      "iso639_3": "kan",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Knda",
+          "name": "Kannada",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Karnataka, including Bengaluru."
+    },
+    {
+      "id": "sinhala",
+      "slug": "sinhala",
+      "englishName": "Sinhala",
+      "nativeName": "සිංහල",
+      "bcp47": "si",
+      "iso639_1": "si",
+      "iso639_3": "sin",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Sinh",
+          "name": "Sinhala",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Spoken and written Sinhala differ considerably.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The most widely spoken language of Sri Lanka."
+    },
+    {
+      "id": "odia",
+      "slug": "odia",
+      "englishName": "Odia",
+      "nativeName": "ଓଡ଼ିଆ",
+      "bcp47": "or",
+      "iso639_1": "or",
+      "iso639_3": "ory",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Orya",
+          "name": "Odia",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Odisha on India's east coast."
+    },
+    {
+      "id": "assamese",
+      "slug": "assamese",
+      "englishName": "Assamese",
+      "nativeName": "অসমীয়া",
+      "bcp47": "as",
+      "iso639_1": "as",
+      "iso639_3": "asm",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Beng",
+          "name": "Bengali-Assamese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Assam and across Northeast India."
+    },
+    {
+      "id": "sindhi",
+      "slug": "sindhi",
+      "englishName": "Sindhi",
+      "nativeName": "سنڌي",
+      "bcp47": "sd",
+      "iso639_1": "sd",
+      "iso639_3": "snd",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        },
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Perso-Arabic script",
+      "dialectNotes": "In India, Sindhi is also written in Devanagari.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Sindh in Pakistan and by Sindhi communities in India and around the world."
+    },
+    {
+      "id": "pashto",
+      "slug": "pashto",
+      "englishName": "Pashto",
+      "nativeName": "پښتو",
+      "bcp47": "ps",
+      "iso639_1": "ps",
+      "iso639_3": "pus",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Northern and southern varieties differ in pronunciation.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Afghanistan and northwestern Pakistan."
+    },
+    {
+      "id": "kashmiri",
+      "slug": "kashmiri",
+      "englishName": "Kashmiri",
+      "nativeName": "کٲشُر",
+      "bcp47": "ks",
+      "iso639_1": "ks",
+      "iso639_3": "kas",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        },
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Perso-Arabic script",
+      "dialectNotes": "Also written in Devanagari by some communities.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in the Kashmir Valley and by Kashmiri communities elsewhere."
+    },
+    {
+      "id": "maithili",
+      "slug": "maithili",
+      "englishName": "Maithili",
+      "nativeName": "मैथिली",
+      "bcp47": "mai",
+      "iso639_1": null,
+      "iso639_3": "mai",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Bihar in India and in the Terai region of Nepal."
+    },
+    {
+      "id": "bhojpuri",
+      "slug": "bhojpuri",
+      "englishName": "Bhojpuri",
+      "nativeName": "भोजपुरी",
+      "bcp47": "bho",
+      "iso639_1": null,
+      "iso639_3": "bho",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Bihar and eastern Uttar Pradesh, and by descendants of Indian communities in Mauritius, Fiji, the Caribbean, and Suriname."
+    },
+    {
+      "id": "dhivehi",
+      "slug": "dhivehi",
+      "englishName": "Dhivehi",
+      "nativeName": "ދިވެހި",
+      "bcp47": "dv",
+      "iso639_1": "dv",
+      "iso639_3": "div",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Thaa",
+          "name": "Thaana",
+          "direction": "rtl"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of the Maldives, written right to left in the Thaana script."
+    },
+    {
+      "id": "dzongkha",
+      "slug": "dzongkha",
+      "englishName": "Dzongkha",
+      "nativeName": "རྫོང་ཁ",
+      "bcp47": "dz",
+      "iso639_1": "dz",
+      "iso639_3": "dzo",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Tibt",
+          "name": "Tibetan",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The national language of Bhutan."
+    },
+    {
+      "id": "balochi",
+      "slug": "balochi",
+      "englishName": "Balochi",
+      "nativeName": "بلوچی",
+      "bcp47": "bal",
+      "iso639_1": null,
+      "iso639_3": "bal",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Eastern, western, and southern varieties differ considerably.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Balochistan across Pakistan, Iran, and Afghanistan, and in the Gulf."
+    },
+    {
+      "id": "konkani",
+      "slug": "konkani",
+      "englishName": "Konkani",
+      "nativeName": "कोंकणी",
+      "bcp47": "kok",
+      "iso639_1": null,
+      "iso639_3": "kok",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        },
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        },
+        {
+          "code": "Knda",
+          "name": "Kannada",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Goan Konkani (Devanagari script)",
+      "dialectNotes": "Written in several scripts, including Devanagari, Roman, and Kannada.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken along India's western coast, especially in Goa and coastal Karnataka."
+    },
+    {
+      "id": "manipuri",
+      "slug": "manipuri",
+      "englishName": "Manipuri (Meitei)",
+      "nativeName": "ꯃꯩꯇꯩꯂꯣꯟ",
+      "bcp47": "mni",
+      "iso639_1": null,
+      "iso639_3": "mni",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Mtei",
+          "name": "Meetei Mayek",
+          "direction": "ltr"
+        },
+        {
+          "code": "Beng",
+          "name": "Bengali-Assamese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Meetei Mayek script",
+      "dialectNotes": "Also written in the Bengali-Assamese script.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The main language of Manipur in Northeast India."
+    },
+    {
+      "id": "sanskrit",
+      "slug": "sanskrit",
+      "englishName": "Sanskrit",
+      "nativeName": "संस्कृतम्",
+      "bcp47": "sa",
+      "iso639_1": "sa",
+      "iso639_3": "san",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "A classical language. Word frequencies depend heavily on which texts are counted.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "A classical language of South Asia whose vocabulary runs through many modern languages."
+    },
+    {
+      "id": "dogri",
+      "slug": "dogri",
+      "englishName": "Dogri",
+      "nativeName": "डोगरी",
+      "bcp47": "doi",
+      "iso639_1": null,
+      "iso639_3": "doi",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken mainly in Jammu and parts of Himachal Pradesh and Punjab."
+    },
+    {
+      "id": "santali",
+      "slug": "santali",
+      "englishName": "Santali",
+      "nativeName": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "bcp47": "sat",
+      "iso639_1": null,
+      "iso639_3": "sat",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Olck",
+          "name": "Ol Chiki",
+          "direction": "ltr"
+        },
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        },
+        {
+          "code": "Beng",
+          "name": "Bengali-Assamese",
+          "direction": "ltr"
+        },
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Ol Chiki script",
+      "dialectNotes": "Also written in Devanagari, Bengali-Assamese, Odia, and Roman scripts.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken by Santal communities across Jharkhand, West Bengal, Odisha, Bangladesh, and Nepal."
+    },
+    {
+      "id": "bodo",
+      "slug": "bodo",
+      "englishName": "Bodo",
+      "nativeName": "बर'",
+      "bcp47": "brx",
+      "iso639_1": null,
+      "iso639_3": "brx",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken mainly in Assam in Northeast India."
+    },
+    {
+      "id": "newar",
+      "slug": "newar",
+      "englishName": "Newar (Nepal Bhasa)",
+      "nativeName": "नेपाल भाषा",
+      "bcp47": "new",
+      "iso639_1": null,
+      "iso639_3": "new",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Also written historically in the Ranjana and Prachalit scripts.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of the Newar people of the Kathmandu Valley."
+    },
+    {
+      "id": "awadhi",
+      "slug": "awadhi",
+      "englishName": "Awadhi",
+      "nativeName": "अवधी",
+      "bcp47": "awa",
+      "iso639_1": null,
+      "iso639_3": "awa",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in the Awadh region of Uttar Pradesh and parts of Nepal."
+    },
+    {
+      "id": "magahi",
+      "slug": "magahi",
+      "englishName": "Magahi",
+      "nativeName": "मगही",
+      "bcp47": "mag",
+      "iso639_1": null,
+      "iso639_3": "mag",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in southern Bihar and parts of Jharkhand."
+    },
+    {
+      "id": "chhattisgarhi",
+      "slug": "chhattisgarhi",
+      "englishName": "Chhattisgarhi",
+      "nativeName": "छत्तीसगढ़ी",
+      "bcp47": "hne",
+      "iso639_1": null,
+      "iso639_3": "hne",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The main language of Chhattisgarh in central India."
+    },
+    {
+      "id": "garhwali",
+      "slug": "garhwali",
+      "englishName": "Garhwali",
+      "nativeName": "गढ़वळि",
+      "bcp47": "gbm",
+      "iso639_1": null,
+      "iso639_3": "gbm",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in the Garhwal region of Uttarakhand."
+    },
+    {
+      "id": "kumaoni",
+      "slug": "kumaoni",
+      "englishName": "Kumaoni",
+      "nativeName": "कुमाऊँनी",
+      "bcp47": "kfy",
+      "iso639_1": null,
+      "iso639_3": "kfy",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Deva",
+          "name": "Devanagari",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in the Kumaon region of Uttarakhand."
+    },
+    {
+      "id": "saraiki",
+      "slug": "saraiki",
+      "englishName": "Saraiki",
+      "nativeName": "سرائیکی",
+      "bcp47": "skr",
+      "iso639_1": null,
+      "iso639_3": "skr",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in southern Punjab in Pakistan."
+    },
+    {
+      "id": "tulu",
+      "slug": "tulu",
+      "englishName": "Tulu",
+      "nativeName": "ತುಳು",
+      "bcp47": "tcy",
+      "iso639_1": null,
+      "iso639_3": "tcy",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Knda",
+          "name": "Kannada",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Usually written in Kannada script today. The historical Tulu-Tigalari script is being revived.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in coastal Karnataka and northern Kerala, including Mangaluru and Udupi."
+    },
+    {
+      "id": "rohingya",
+      "slug": "rohingya",
+      "englishName": "Rohingya",
+      "nativeName": "Ruáingga",
+      "bcp47": "rhg",
+      "iso639_1": null,
+      "iso639_3": "rhg",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        },
+        {
+          "code": "Rohg",
+          "name": "Hanifi Rohingya",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Rohingyalish (Latin script)",
+      "dialectNotes": "Also written in the Hanifi Rohingya script, right to left.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken by Rohingya communities in Myanmar, Bangladesh, and around the world."
+    },
+    {
+      "id": "kokborok",
+      "slug": "kokborok",
+      "englishName": "Kokborok",
+      "nativeName": "Kókborok",
+      "bcp47": "trp",
+      "iso639_1": null,
+      "iso639_3": "trp",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        },
+        {
+          "code": "Beng",
+          "name": "Bengali-Assamese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Written in both Roman and Bengali-Assamese scripts.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Tripura in Northeast India and parts of Bangladesh."
+    },
+    {
+      "id": "mizo",
+      "slug": "mizo",
+      "englishName": "Mizo",
+      "nativeName": "Mizo ṭawng",
+      "bcp47": "lus",
+      "iso639_1": null,
+      "iso639_3": "lus",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The main language of Mizoram in Northeast India."
+    },
+    {
+      "id": "khasi",
+      "slug": "khasi",
+      "englishName": "Khasi",
+      "nativeName": "Ka Ktien Khasi",
+      "bcp47": "kha",
+      "iso639_1": null,
+      "iso639_3": "kha",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Meghalaya in Northeast India and parts of Bangladesh."
+    },
+    {
+      "id": "garo",
+      "slug": "garo",
+      "englishName": "Garo",
+      "nativeName": "A·chik",
+      "bcp47": "grt",
+      "iso639_1": null,
+      "iso639_3": "grt",
+      "group": "south-asian",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Meghalaya, Assam, and parts of Bangladesh."
+    },
+    {
+      "id": "spanish",
+      "slug": "spanish",
+      "englishName": "Spanish",
+      "nativeName": "Español",
+      "bcp47": "es",
+      "iso639_1": "es",
+      "iso639_3": "spa",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Vocabulary and pronunciation vary between Spain and Latin America.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken across Spain and most of Latin America, and widely in the United States."
+    },
+    {
+      "id": "french",
+      "slug": "french",
+      "englishName": "French",
+      "nativeName": "Français",
+      "bcp47": "fr",
+      "iso639_1": "fr",
+      "iso639_3": "fra",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in France, Canada, Belgium, Switzerland, and across West and Central Africa."
+    },
+    {
+      "id": "mandarin-chinese",
+      "slug": "mandarin-chinese",
+      "englishName": "Mandarin Chinese",
+      "nativeName": "普通话",
+      "bcp47": "zh-Hans",
+      "iso639_1": "zh",
+      "iso639_3": "cmn",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Hans",
+          "name": "Simplified Chinese",
+          "direction": "ltr"
+        },
+        {
+          "code": "Hant",
+          "name": "Traditional Chinese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Standard Mandarin (simplified characters)",
+      "dialectNotes": "Taiwan uses traditional characters and some different vocabulary.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The most widely spoken language in China, also used in Taiwan and Singapore."
+    },
+    {
+      "id": "arabic",
+      "slug": "arabic",
+      "englishName": "Arabic",
+      "nativeName": "العربية",
+      "bcp47": "ar",
+      "iso639_1": "ar",
+      "iso639_3": "arb",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Modern Standard Arabic",
+      "dialectNotes": "Spoken dialects such as Egyptian, Levantine, and Gulf Arabic differ a lot from the written standard.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken across the Middle East and North Africa, and the language of a vast literary and religious tradition."
+    },
+    {
+      "id": "portuguese",
+      "slug": "portuguese",
+      "englishName": "Portuguese",
+      "nativeName": "Português",
+      "bcp47": "pt",
+      "iso639_1": "pt",
+      "iso639_3": "por",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Brazilian and European Portuguese differ in vocabulary and pronunciation.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Brazil, Portugal, Angola, Mozambique, and beyond."
+    },
+    {
+      "id": "japanese",
+      "slug": "japanese",
+      "englishName": "Japanese",
+      "nativeName": "日本語",
+      "bcp47": "ja",
+      "iso639_1": "ja",
+      "iso639_3": "jpn",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Jpan",
+          "name": "Japanese (kanji and kana)",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Japan, written with a mix of kanji, hiragana, and katakana."
+    },
+    {
+      "id": "korean",
+      "slug": "korean",
+      "englishName": "Korean",
+      "nativeName": "한국어",
+      "bcp47": "ko",
+      "iso639_1": "ko",
+      "iso639_3": "kor",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Kore",
+          "name": "Hangul",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of North and South Korea, written in Hangul."
+    },
+    {
+      "id": "german",
+      "slug": "german",
+      "englishName": "German",
+      "nativeName": "Deutsch",
+      "bcp47": "de",
+      "iso639_1": "de",
+      "iso639_3": "deu",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Germany, Austria, Switzerland, and neighboring regions."
+    },
+    {
+      "id": "italian",
+      "slug": "italian",
+      "englishName": "Italian",
+      "nativeName": "Italiano",
+      "bcp47": "it",
+      "iso639_1": "it",
+      "iso639_3": "ita",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Italy, also spoken in Switzerland and San Marino."
+    },
+    {
+      "id": "russian",
+      "slug": "russian",
+      "englishName": "Russian",
+      "nativeName": "Русский",
+      "bcp47": "ru",
+      "iso639_1": "ru",
+      "iso639_3": "rus",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Cyrl",
+          "name": "Cyrillic",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken across Russia and widely in Central Asia and Eastern Europe."
+    },
+    {
+      "id": "turkish",
+      "slug": "turkish",
+      "englishName": "Turkish",
+      "nativeName": "Türkçe",
+      "bcp47": "tr",
+      "iso639_1": "tr",
+      "iso639_3": "tur",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Türkiye and Northern Cyprus."
+    },
+    {
+      "id": "vietnamese",
+      "slug": "vietnamese",
+      "englishName": "Vietnamese",
+      "nativeName": "Tiếng Việt",
+      "bcp47": "vi",
+      "iso639_1": "vi",
+      "iso639_3": "vie",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Northern and southern pronunciations differ.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Vietnam, written in a Latin alphabet with tone marks."
+    },
+    {
+      "id": "thai",
+      "slug": "thai",
+      "englishName": "Thai",
+      "nativeName": "ภาษาไทย",
+      "bcp47": "th",
+      "iso639_1": "th",
+      "iso639_3": "tha",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Thai",
+          "name": "Thai",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Thailand."
+    },
+    {
+      "id": "indonesian",
+      "slug": "indonesian",
+      "englishName": "Indonesian",
+      "nativeName": "Bahasa Indonesia",
+      "bcp47": "id",
+      "iso639_1": "id",
+      "iso639_3": "ind",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The national language of Indonesia, closely related to Malay."
+    },
+    {
+      "id": "filipino",
+      "slug": "filipino",
+      "englishName": "Filipino (Tagalog)",
+      "nativeName": "Filipino",
+      "bcp47": "fil",
+      "iso639_1": null,
+      "iso639_3": "fil",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Filipino is the national standard based on Tagalog.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The national language of the Philippines."
+    },
+    {
+      "id": "persian",
+      "slug": "persian",
+      "englishName": "Persian",
+      "nativeName": "فارسی",
+      "bcp47": "fa",
+      "iso639_1": "fa",
+      "iso639_3": "fas",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Arab",
+          "name": "Perso-Arabic",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Iranian Persian (Farsi)",
+      "dialectNotes": "Dari in Afghanistan and Tajik in Tajikistan are closely related varieties.",
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Iran, Afghanistan, and Tajikistan, with a celebrated poetic tradition."
+    },
+    {
+      "id": "swahili",
+      "slug": "swahili",
+      "englishName": "Swahili",
+      "nativeName": "Kiswahili",
+      "bcp47": "sw",
+      "iso639_1": "sw",
+      "iso639_3": "swa",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken across East Africa, including Kenya, Tanzania, and Uganda."
+    },
+    {
+      "id": "greek",
+      "slug": "greek",
+      "englishName": "Greek",
+      "nativeName": "Ελληνικά",
+      "bcp47": "el",
+      "iso639_1": "el",
+      "iso639_3": "ell",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Grek",
+          "name": "Greek",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Greece and Cyprus."
+    },
+    {
+      "id": "dutch",
+      "slug": "dutch",
+      "englishName": "Dutch",
+      "nativeName": "Nederlands",
+      "bcp47": "nl",
+      "iso639_1": "nl",
+      "iso639_3": "nld",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Flemish in Belgium is a variety of Dutch.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in the Netherlands, Belgium, and Suriname."
+    },
+    {
+      "id": "polish",
+      "slug": "polish",
+      "englishName": "Polish",
+      "nativeName": "Polski",
+      "bcp47": "pl",
+      "iso639_1": "pl",
+      "iso639_3": "pol",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Poland."
+    },
+    {
+      "id": "ukrainian",
+      "slug": "ukrainian",
+      "englishName": "Ukrainian",
+      "nativeName": "Українська",
+      "bcp47": "uk",
+      "iso639_1": "uk",
+      "iso639_3": "ukr",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Cyrl",
+          "name": "Cyrillic",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Ukraine."
+    },
+    {
+      "id": "hebrew",
+      "slug": "hebrew",
+      "englishName": "Hebrew",
+      "nativeName": "עברית",
+      "bcp47": "he",
+      "iso639_1": "he",
+      "iso639_3": "heb",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Hebr",
+          "name": "Hebrew",
+          "direction": "rtl"
+        }
+      ],
+      "variant": "Modern Hebrew",
+      "dialectNotes": null,
+      "direction": "rtl",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Israel, written right to left."
+    },
+    {
+      "id": "malay",
+      "slug": "malay",
+      "englishName": "Malay",
+      "nativeName": "Bahasa Melayu",
+      "bcp47": "ms",
+      "iso639_1": "ms",
+      "iso639_3": "zsm",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Standard Malay",
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Malaysia, Brunei, and Singapore, closely related to Indonesian."
+    },
+    {
+      "id": "cantonese",
+      "slug": "cantonese",
+      "englishName": "Cantonese",
+      "nativeName": "廣東話",
+      "bcp47": "yue-Hant",
+      "iso639_1": null,
+      "iso639_3": "yue",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Hant",
+          "name": "Traditional Chinese",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Written Cantonese differs from written Standard Chinese.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Hong Kong, Macau, Guangdong, and many overseas Chinese communities."
+    },
+    {
+      "id": "romanian",
+      "slug": "romanian",
+      "englishName": "Romanian",
+      "nativeName": "Română",
+      "bcp47": "ro",
+      "iso639_1": "ro",
+      "iso639_3": "ron",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Spoken in Romania and Moldova."
+    },
+    {
+      "id": "swedish",
+      "slug": "swedish",
+      "englishName": "Swedish",
+      "nativeName": "Svenska",
+      "bcp47": "sv",
+      "iso639_1": "sv",
+      "iso639_3": "swe",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Sweden, also spoken in parts of Finland."
+    },
+    {
+      "id": "norwegian",
+      "slug": "norwegian",
+      "englishName": "Norwegian",
+      "nativeName": "Norsk",
+      "bcp47": "nb",
+      "iso639_1": "nb",
+      "iso639_3": "nob",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": "Bokmål",
+      "dialectNotes": "Norway has two written standards, Bokmål and Nynorsk, and many spoken dialects.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Norway."
+    },
+    {
+      "id": "danish",
+      "slug": "danish",
+      "englishName": "Danish",
+      "nativeName": "Dansk",
+      "bcp47": "da",
+      "iso639_1": "da",
+      "iso639_3": "dan",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Denmark."
+    },
+    {
+      "id": "finnish",
+      "slug": "finnish",
+      "englishName": "Finnish",
+      "nativeName": "Suomi",
+      "bcp47": "fi",
+      "iso639_1": "fi",
+      "iso639_3": "fin",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "Spoken Finnish differs noticeably from the written standard.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Finland."
+    },
+    {
+      "id": "hungarian",
+      "slug": "hungarian",
+      "englishName": "Hungarian",
+      "nativeName": "Magyar",
+      "bcp47": "hu",
+      "iso639_1": "hu",
+      "iso639_3": "hun",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of Hungary."
+    },
+    {
+      "id": "czech",
+      "slug": "czech",
+      "englishName": "Czech",
+      "nativeName": "Čeština",
+      "bcp47": "cs",
+      "iso639_1": "cs",
+      "iso639_3": "ces",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The language of the Czech Republic."
+    },
+    {
+      "id": "amharic",
+      "slug": "amharic",
+      "englishName": "Amharic",
+      "nativeName": "አማርኛ",
+      "bcp47": "am",
+      "iso639_1": "am",
+      "iso639_3": "amh",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Ethi",
+          "name": "Ge'ez (Ethiopic)",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": null,
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "The working language of Ethiopia, written in the Ge'ez script."
+    },
+    {
+      "id": "english",
+      "slug": "english",
+      "englishName": "English",
+      "nativeName": "English",
+      "bcp47": "en",
+      "iso639_1": "en",
+      "iso639_3": "eng",
+      "group": "world",
+      "scripts": [
+        {
+          "code": "Latn",
+          "name": "Latin",
+          "direction": "ltr"
+        }
+      ],
+      "variant": null,
+      "dialectNotes": "This collection would serve learners of English, with meanings explained in simple English.",
+      "direction": "ltr",
+      "status": "planned",
+      "curationPriority": null,
+      "description": "Useful for people learning English, and as a reference for the other collections."
+    }
+  ]
+}

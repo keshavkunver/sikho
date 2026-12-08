@@ -3,24 +3,55 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "npm run data:build && next dev --port 3005",
+    "build": "npm run data:build && next build",
+    "start": "next start --port 3005",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "data:build": "tsx scripts/build-data.ts",
+    "data:validate": "tsx scripts/validate-data.ts",
+    "data:import": "tsx scripts/import-dataset.ts",
+    "data:schemas": "tsx scripts/generate-schemas.ts",
+    "verify:no-fixtures": "tsx scripts/verify-no-fixtures.ts",
+    "check": "npm run lint && npm run typecheck && npm test"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.88.0",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
+    "@types/papaparse": "^5.5.2",
+    "@types/pdfkit": "^0.17.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/tar-stream": "^3.1.5",
+    "@types/unbzip2-stream": "^1.4.3",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "exceljs": "^4.4.0",
+    "fflate": "^0.8.3",
+    "fontkit": "^3.0.0",
+    "jsdom": "^29.1.1",
+    "papaparse": "^5.7.1",
+    "pdfkit": "^0.21.0",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "tar-stream": "^3.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "unbzip2-stream": "^1.4.3",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=20.9"
   }
 }
